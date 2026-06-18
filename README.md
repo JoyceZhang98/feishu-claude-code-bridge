@@ -30,6 +30,11 @@ npm i -g lark-channel-bridge
 pnpm add -g lark-channel-bridge
 ```
 
+> **English-translated UI?** Install this fork directly — main has card / status / config / account / run-card strings translated to English:
+> ```bash
+> npm i -g github:JoyceZhang98/feishu-claude-code-bridge
+> ```
+
 ## First run
 
 ```bash
